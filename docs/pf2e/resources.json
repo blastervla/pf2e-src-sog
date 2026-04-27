@@ -1,0 +1,1048 @@
+{
+  "resources": [
+    {
+      "id": "energizing_pill__sog4_",
+      "name": "Energizing Pill",
+      "path": "resources/item_energizing_pill_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.322606+00:00"
+    },
+    {
+      "id": "feat_i_sense_malevolence__sog4_",
+      "name": "I Sense Malevolence",
+      "path": "resources/feat_i_sense_malevolence_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sog4",
+      "name": "source_sog4",
+      "path": "resources/source_source_sog4.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "ascendant_dragon_spirit__sog4_",
+      "name": "Ascendant Dragon Spirit",
+      "path": "resources/item_ascendant_dragon_spirit_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.322059+00:00"
+    },
+    {
+      "id": "fortune_cord__sog4_",
+      "name": "Fortune Cord",
+      "path": "resources/item_fortune_cord_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.323558+00:00"
+    },
+    {
+      "id": "winters_breath__sog2_",
+      "name": "Winter's Breath",
+      "path": "resources/spell_winter_s_breath_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_comforting_presence__sog2_",
+      "name": "Comforting Presence",
+      "path": "resources/feat_comforting_presence_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mindscape_shift__sog3_",
+      "name": "Mindscape Shift",
+      "path": "resources/spell_mindscape_shift_sog3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_rapid_retraining__sog4_",
+      "name": "Rapid Retraining",
+      "path": "resources/feat_rapid_retraining_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sleep_of_the_reborn__sog4_",
+      "name": "Sleep of the Reborn",
+      "path": "resources/feat_sleep_of_the_reborn_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thundering_fury_dadao__sog4_",
+      "name": "Thundering Fury Dadao",
+      "path": "resources/weapon_thundering_fury_dadao_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_empathy_incarnate__sog4_",
+      "name": "Empathy Incarnate",
+      "path": "resources/feat_empathy_incarnate_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moonsilver_necklace__sog4_",
+      "name": "Moonsilver Necklace",
+      "path": "resources/item_moonsilver_necklace_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.325168+00:00"
+    },
+    {
+      "id": "injigo_s_loving_embrace__sog3_",
+      "name": "Injigo's Loving Embrace",
+      "path": "resources/item_injigo_s_loving_embrace_sog3.rpg",
+      "updated_at": "2026-04-20T18:19:34.320694+00:00"
+    },
+    {
+      "id": "feat_release_the_light__sog4_",
+      "name": "Release the Light",
+      "path": "resources/feat_release_the_light_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dragonfire_halfbow__sog4_",
+      "name": "Dragonfire Halfbow",
+      "path": "resources/weapon_dragonfire_halfbow_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "prophets_luck__sog2_",
+      "name": "Prophet's Luck",
+      "path": "resources/spell_prophet_s_luck_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "willowshore_waldgeist__sog3_",
+      "name": "Willowshore Waldgeist",
+      "path": "resources/monster_willowshore_waldgeist_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "four_tiger_blade__sog4_",
+      "name": "Four-Tiger Blade",
+      "path": "resources/weapon_four_tiger_blade_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "privacy_ward_fulu_chamber__sog1_",
+      "name": "Privacy Ward Fulu (Chamber)",
+      "path": "resources/item_privacy_ward_fulu_chamber_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.314428+00:00"
+    },
+    {
+      "id": "red_hooded_thatchling__sog1_",
+      "name": "Red-Hooded Thatchling",
+      "path": "resources/monster_red_hooded_thatchling_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "feat_weight_of_experience__sog4_",
+      "name": "Weight of Experience",
+      "path": "resources/feat_weight_of_experience_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "meokdan__sog2_",
+      "name": "Meokdan",
+      "path": "resources/monster_meokdan_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "lacquered_waist_drum__sog4_",
+      "name": "Lacquered Waist Drum",
+      "path": "resources/item_lacquered_waist_drum_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.324937+00:00"
+    },
+    {
+      "id": "yuni__sog2_",
+      "name": "Yuni",
+      "path": "resources/monster_yuni_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "heh_shan_bao__sog3_",
+      "name": "Heh Shan-Bao",
+      "path": "resources/monster_heh_shan_bao_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "sacred_nimbus__sog2_",
+      "name": "Sacred Nimbus",
+      "path": "resources/spell_sacred_nimbus_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shinigami__sog1_",
+      "name": "Shinigami",
+      "path": "resources/monster_shinigami_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "taljjae_tassel__sog4_",
+      "name": "Taljjae Tassel",
+      "path": "resources/item_taljjae_tassel_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.329347+00:00"
+    },
+    {
+      "id": "false_governor__sog4_",
+      "name": "False Governor",
+      "path": "resources/monster_false_governor_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "vashu_s_ninth_life__sog3_",
+      "name": "Vashu's Ninth Life",
+      "path": "resources/item_vashu_s_ninth_life_sog3.rpg",
+      "updated_at": "2026-04-20T18:19:34.321847+00:00"
+    },
+    {
+      "id": "bakeneko__sog2_",
+      "name": "Bakeneko",
+      "path": "resources/monster_bakeneko_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "skyfang_crystal__sog4_",
+      "name": "Skyfang Crystal",
+      "path": "resources/item_skyfang_crystal_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.329100+00:00"
+    },
+    {
+      "id": "hu_ban_niang__sog1_",
+      "name": "Hu Ban-Niang",
+      "path": "resources/monster_hu_ban_niang_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "sensei_s_parasol__sog4_",
+      "name": "Sensei's Parasol",
+      "path": "resources/weapon_sensei_s_parasol_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_unbreakable_resolve__sog4_",
+      "name": "Unbreakable Resolve",
+      "path": "resources/feat_unbreakable_resolve_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "akashti__sog3_",
+      "name": "Akashti",
+      "path": "resources/monster_akashti_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "moon_blossom_tea__sog2_",
+      "name": "Moon Blossom Tea",
+      "path": "resources/item_moon_blossom_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.318139+00:00"
+    },
+    {
+      "id": "noppera_bo_occultist__sog1_",
+      "name": "Noppera-Bo Occultist",
+      "path": "resources/monster_noppera_bo_occultist_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "lumber_lord_s_axe__sog4_",
+      "name": "Lumber Lord's Axe",
+      "path": "resources/weapon_lumber_lord_s_axe_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "kugaptees_blessing__sog1_",
+      "name": "Kugaptee's Blessing",
+      "path": "resources/monster_kugaptee_s_blessing_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "resolute_mind_wrap__sog2_",
+      "name": "Resolute Mind Wrap",
+      "path": "resources/item_resolute_mind_wrap_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.318968+00:00"
+    },
+    {
+      "id": "feat_let_s_try_that_again__sog4_",
+      "name": "Let's Try That Again",
+      "path": "resources/feat_let_s_try_that_again_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gurglegut__sog4_",
+      "name": "Gurglegut",
+      "path": "resources/monster_gurglegut_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "resurrection_tea__sog2_",
+      "name": "Resurrection Tea",
+      "path": "resources/item_resurrection_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.319203+00:00"
+    },
+    {
+      "id": "feat_see_you_in_hell__sog4_",
+      "name": "See You in Hell",
+      "path": "resources/feat_see_you_in_hell_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stone_soul_siblings__sog4_",
+      "name": "Stone Soul Siblings",
+      "path": "resources/feat_stone_soul_siblings_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "martial_noppera_bo_impersonator__sog3_",
+      "name": "Martial Noppera-Bo Impersonator",
+      "path": "resources/monster_martial_noppera_bo_impersonator_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "silversoul_bomb__sog4_",
+      "name": "Silversoul Bomb",
+      "path": "resources/item_silversoul_bomb_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.327775+00:00"
+    },
+    {
+      "id": "shimmerthief__sog3_",
+      "name": "Shimmerthief",
+      "path": "resources/monster_shimmerthief_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "feat_clinging_to_life__sog4_",
+      "name": "Clinging to Life",
+      "path": "resources/feat_clinging_to_life_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "last_nights_vigil__sog2_",
+      "name": "Last Night's Vigil",
+      "path": "resources/spell_last_night_s_vigil_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shou_matsuki__sog1_",
+      "name": "Shou Matsuki",
+      "path": "resources/monster_shou_matsuki_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "animated_cookware_swarm__sog1_",
+      "name": "Animated Cookware Swarm",
+      "path": "resources/monster_animated_cookware_swarm_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "silsyche__sog3_",
+      "name": "Silsyche",
+      "path": "resources/monster_silsyche_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "heh_shan_bao__sog4_",
+      "name": "Heh Shan-Bao",
+      "path": "resources/monster_heh_shan_bao_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "spider_lily_tattoo__sog1_",
+      "name": "Spider Lily Tattoo",
+      "path": "resources/item_spider_lily_tattoo_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.314947+00:00"
+    },
+    {
+      "id": "feat_i_ve_had_many_jobs__sog4_",
+      "name": "I've Had Many Jobs",
+      "path": "resources/feat_i_ve_had_many_jobs_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_wisdom_from_another_life__sog4_",
+      "name": "Wisdom From Another Life",
+      "path": "resources/feat_wisdom_from_another_life_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "fan_of_falling_words__sog4_",
+      "name": "Fan of Falling Words",
+      "path": "resources/item_fan_of_falling_words_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.323020+00:00"
+    },
+    {
+      "id": "destroy_mindscape__sog3_",
+      "name": "Destroy Mindscape",
+      "path": "resources/spell_destroy_mindscape_sog3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lifes_fresh_bloom__sog2_",
+      "name": "Life's Fresh Bloom",
+      "path": "resources/spell_life_s_fresh_bloom_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "sog2",
+      "name": "source_sog2",
+      "path": "resources/source_source_sog2.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "firecracker_fulu__sog1_",
+      "name": "Firecracker Fulu",
+      "path": "resources/item_firecracker_fulu_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.312629+00:00"
+    },
+    {
+      "id": "sog3",
+      "name": "source_sog3",
+      "path": "resources/source_source_sog3.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "iogaka__sog2_",
+      "name": "Iogaka",
+      "path": "resources/monster_iogaka_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "shrine_maiden__sog3_",
+      "name": "Shrine Maiden",
+      "path": "resources/monster_shrine_maiden_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "dragon_turtle_artillery__sog4_",
+      "name": "Dragon Turtle Artillery",
+      "path": "resources/item_dragon_turtle_artillery_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.322324+00:00"
+    },
+    {
+      "id": "kinburi_s_sandals_of_bounding__sog3_",
+      "name": "Kinburi's Sandals of Bounding",
+      "path": "resources/item_kinburi_s_sandals_of_bounding_sog3.rpg",
+      "updated_at": "2026-04-20T18:19:34.321433+00:00"
+    },
+    {
+      "id": "feat_calm_and_centered__sog2_",
+      "name": "Calm and Centered",
+      "path": "resources/feat_calm_and_centered_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thatchling__sog1_",
+      "name": "Thatchling",
+      "path": "resources/monster_thatchling_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "ransack_the_night__sog2_",
+      "name": "Ransack the Night",
+      "path": "resources/spell_ransack_the_night_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ugly_cute_s_gift__sog1_",
+      "name": "Ugly Cute's Gift",
+      "path": "resources/item_ugly_cute_s_gift_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.315601+00:00"
+    },
+    {
+      "id": "folklore_enthusiast__sog0_",
+      "name": "Folklore Enthusiast",
+      "path": "resources/background_folklore_enthusiast_sog0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_you_seem_somewhat_familiar__sog4_",
+      "name": "You Seem Somewhat Familiar",
+      "path": "resources/feat_you_seem_somewhat_familiar_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spellcasting_noppera_bo_impersonator__sog3_",
+      "name": "Spellcasting Noppera-Bo Impersonator",
+      "path": "resources/monster_spellcasting_noppera_bo_impersonator_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "invigorating_soap__sog2_",
+      "name": "Invigorating Soap",
+      "path": "resources/item_invigorating_soap_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.317445+00:00"
+    },
+    {
+      "id": "panaceatic_salve__sog4_",
+      "name": "Panaceatic Salve",
+      "path": "resources/item_panaceatic_salve_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.325493+00:00"
+    },
+    {
+      "id": "shisagishin__sog4_",
+      "name": "Shisagishin",
+      "path": "resources/monster_shisagishin_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "exorcist__sog3_",
+      "name": "Exorcist",
+      "path": "resources/monster_exorcist_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "dragon_turtle_armor__sog4_",
+      "name": "Dragon Turtle Armor",
+      "path": "resources/armor_dragon_turtle_armor_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_animal_soul_siblings__sog4_",
+      "name": "Animal Soul Siblings",
+      "path": "resources/feat_animal_soul_siblings_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cape_of_justice__sog1_",
+      "name": "Cape of Justice",
+      "path": "resources/item_cape_of_justice_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.312111+00:00"
+    },
+    {
+      "id": "guhdggi__sog2_",
+      "name": "Guhdggi",
+      "path": "resources/monster_guhdggi_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "spirit_trap__sog1_",
+      "name": "Spirit Trap",
+      "path": "resources/item_spirit_trap_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.315216+00:00"
+    },
+    {
+      "id": "longnight_tea__sog2_",
+      "name": "Longnight Tea",
+      "path": "resources/item_longnight_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.317793+00:00"
+    },
+    {
+      "id": "jiang_shi_bell__sog4_",
+      "name": "Jiang-Shi Bell",
+      "path": "resources/item_jiang_shi_bell_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.324488+00:00"
+    },
+    {
+      "id": "wall_of_mirrors__sog2_",
+      "name": "Wall of Mirrors",
+      "path": "resources/spell_wall_of_mirrors_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "phantom_raven__sog1_",
+      "name": "Phantom Raven",
+      "path": "resources/monster_phantom_raven_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "purgatory_emissary_s_staff__sog4_",
+      "name": "Purgatory Emissary's Staff",
+      "path": "resources/item_purgatory_emissary_s_staff_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.326964+00:00"
+    },
+    {
+      "id": "noppera_bo_hood__sog1_",
+      "name": "Noppera-Bo Hood",
+      "path": "resources/item_noppera_bo_hood_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.313751+00:00"
+    },
+    {
+      "id": "zoudou_the_zealous__sog1_",
+      "name": "Zoudou the Zealous",
+      "path": "resources/monster_zoudou_the_zealous_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "kagekuma__sog3_",
+      "name": "Kagekuma",
+      "path": "resources/monster_kagekuma_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "feat_like_a_roach__sog4_",
+      "name": "Like a Roach",
+      "path": "resources/feat_like_a_roach_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "noppera_bo_trickster__sog1_",
+      "name": "Noppera-Bo Trickster",
+      "path": "resources/monster_noppera_bo_trickster_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "feat_linguistic_revival__sog4_",
+      "name": "Linguistic Revival",
+      "path": "resources/feat_linguistic_revival_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ghost_scarf__sog2_",
+      "name": "Ghost Scarf",
+      "path": "resources/item_ghost_scarf_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.316858+00:00"
+    },
+    {
+      "id": "feat_indomitable_spirit__sog4_",
+      "name": "Indomitable Spirit",
+      "path": "resources/feat_indomitable_spirit_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_go_with_the_flow__sog2_",
+      "name": "Go With the Flow",
+      "path": "resources/feat_go_with_the_flow_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "phantom_boar__sog1_",
+      "name": "Phantom Boar",
+      "path": "resources/monster_phantom_boar_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "hongrui_s_gratitude__sog1_",
+      "name": "Hongrui's Gratitude",
+      "path": "resources/item_hongrui_s_gratitude_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.313101+00:00"
+    },
+    {
+      "id": "path_maiden__sog4_",
+      "name": "Path Maiden",
+      "path": "resources/monster_path_maiden_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "southbank_traditionalist__sog0_",
+      "name": "Southbank Traditionalist",
+      "path": "resources/background_southbank_traditionalist_sog0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "cycle_of_retribution__sog2_",
+      "name": "Cycle of Retribution",
+      "path": "resources/spell_cycle_of_retribution_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "the_chewer__sog2_",
+      "name": "The Chewer",
+      "path": "resources/monster_the_chewer_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "tomorrows_dawn__sog2_",
+      "name": "Tomorrow's Dawn",
+      "path": "resources/spell_tomorrow_s_dawn_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "covenant_tea__sog2_",
+      "name": "Covenant Tea",
+      "path": "resources/item_covenant_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.316248+00:00"
+    },
+    {
+      "id": "vengeful_demon_s_tears__sog4_",
+      "name": "Vengeful Demon's Tears",
+      "path": "resources/item_vengeful_demon_s_tears_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.329833+00:00"
+    },
+    {
+      "id": "phantom_wolf__sog1_",
+      "name": "Phantom Wolf",
+      "path": "resources/monster_phantom_wolf_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "fated_healing__sog2_",
+      "name": "Fated Healing",
+      "path": "resources/spell_fated_healing_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "stone_spider__sog1_",
+      "name": "Stone Spider",
+      "path": "resources/monster_stone_spider_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "infected_silver__sog4_",
+      "name": "Infected Silver",
+      "path": "resources/item_infected_silver_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.324015+00:00"
+    },
+    {
+      "id": "hairpin_of_blooming_flowers__sog2_",
+      "name": "Hairpin of Blooming Flowers",
+      "path": "resources/item_hairpin_of_blooming_flowers_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.317208+00:00"
+    },
+    {
+      "id": "zhi_hui__sog2_",
+      "name": "Zhi Hui",
+      "path": "resources/monster_zhi_hui_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "peace_in_dreams_tea__sog2_",
+      "name": "Peace in Dreams Tea",
+      "path": "resources/item_peace_in_dreams_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.318418+00:00"
+    },
+    {
+      "id": "phantom_gecko__sog1_",
+      "name": "Phantom Gecko",
+      "path": "resources/monster_phantom_gecko_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "animated_axe__sog3_",
+      "name": "Animated Axe",
+      "path": "resources/monster_animated_axe_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "evil_reflecting_shield__sog4_",
+      "name": "Evil-Reflecting Shield",
+      "path": "resources/armor_evil_reflecting_shield_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "red_thread_knot__sog2_",
+      "name": "Red Thread Knot",
+      "path": "resources/item_red_thread_knot_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.318664+00:00"
+    },
+    {
+      "id": "feat_pain_is_temporary__sog4_",
+      "name": "Pain is Temporary",
+      "path": "resources/feat_pain_is_temporary_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "outskirt_dweller__sog0_",
+      "name": "Outskirt Dweller",
+      "path": "resources/background_outskirt_dweller_sog0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "gossamer_sash__sog4_",
+      "name": "Gossamer Sash",
+      "path": "resources/item_gossamer_sash_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.323853+00:00"
+    },
+    {
+      "id": "sojiruh__sog2_",
+      "name": "Sojiruh",
+      "path": "resources/monster_sojiruh_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "feat_reincarnated_ridiculer__sog4_",
+      "name": "Reincarnated Ridiculer",
+      "path": "resources/feat_reincarnated_ridiculer_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "animal_turning_fulu__sog1_",
+      "name": "Animal-Turning Fulu",
+      "path": "resources/item_animal_turning_fulu_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.311301+00:00"
+    },
+    {
+      "id": "feat_plant_soul_siblings__sog4_",
+      "name": "Plant Soul Siblings",
+      "path": "resources/feat_plant_soul_siblings_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "privacy_ward_fulu_room__sog1_",
+      "name": "Privacy Ward Fulu (Room)",
+      "path": "resources/item_privacy_ward_fulu_room_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.314205+00:00"
+    },
+    {
+      "id": "xin_yue__sog2_",
+      "name": "Xin Yue",
+      "path": "resources/monster_xin_yue_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "greater_silversoul_bomb__sog4_",
+      "name": "Greater Silversoul Bomb",
+      "path": "resources/item_greater_silversoul_bomb_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.328186+00:00"
+    },
+    {
+      "id": "familiar_shadow__sog3_",
+      "name": "Familiar Shadow",
+      "path": "resources/monster_familiar_shadow_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "spirit_fan__sog2_",
+      "name": "Spirit Fan",
+      "path": "resources/item_spirit_fan_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.319912+00:00"
+    },
+    {
+      "id": "close_ties__sog0_",
+      "name": "Close Ties",
+      "path": "resources/background_close_ties_sog0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "thousand_year_dragonroot__sog4_",
+      "name": "Thousand-Year Dragonroot",
+      "path": "resources/item_thousand_year_dragonroot_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.329591+00:00"
+    },
+    {
+      "id": "fan_hongrui__sog1_",
+      "name": "Fan Hongrui",
+      "path": "resources/monster_fan_hongrui_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "sweetest_solstice__sog2_",
+      "name": "Sweetest Solstice",
+      "path": "resources/spell_sweetest_solstice_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "energizing_tea__sog2_",
+      "name": "Energizing Tea",
+      "path": "resources/item_energizing_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.316495+00:00"
+    },
+    {
+      "id": "phoenix_fulu_holder__sog4_",
+      "name": "Phoenix Fulu Holder",
+      "path": "resources/item_phoenix_fulu_holder_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.325936+00:00"
+    },
+    {
+      "id": "willowshore_urchin__sog0_",
+      "name": "Willowshore Urchin",
+      "path": "resources/background_willowshore_urchin_sog0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "root_boots__sog2_",
+      "name": "Root Boots",
+      "path": "resources/item_root_boots_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.319606+00:00"
+    },
+    {
+      "id": "skilled_noppera_bo_impersonator__sog3_",
+      "name": "Skilled Noppera-Bo Impersonator",
+      "path": "resources/monster_skilled_noppera_bo_impersonator_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "regale_the_lost_ones__sog2_",
+      "name": "Regale the Lost Ones",
+      "path": "resources/spell_regale_the_lost_ones_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "juubun_s_one_thousand_poems__sog3_",
+      "name": "Juubun's One Thousand Poems",
+      "path": "resources/item_juubun_s_one_thousand_poems_sog3.rpg",
+      "updated_at": "2026-04-20T18:19:34.321020+00:00"
+    },
+    {
+      "id": "feat_lingering_echoes__sog4_",
+      "name": "Lingering Echoes",
+      "path": "resources/feat_lingering_echoes_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "fiend_s_hunger__sog1_",
+      "name": "Fiend's Hunger",
+      "path": "resources/item_fiend_s_hunger_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.312452+00:00"
+    },
+    {
+      "id": "feat_this_time_bring_the_body__sog4_",
+      "name": "This Time, Bring the Body",
+      "path": "resources/feat_this_time,_bring_the_body_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sog1",
+      "name": "source_sog1",
+      "path": "resources/source_source_sog1.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "gnaw_at_the_moon__sog2_",
+      "name": "Gnaw at the Moon",
+      "path": "resources/spell_gnaw_at_the_moon_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "sog0",
+      "name": "source_sog0",
+      "path": "resources/source_source_sog0.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_boneyard_acquaintance__sog4_",
+      "name": "Boneyard Acquaintance",
+      "path": "resources/feat_boneyard_acquaintance_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "traveler_s_fulu__sog1_",
+      "name": "Traveler's Fulu",
+      "path": "resources/item_traveler_s_fulu_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.315400+00:00"
+    },
+    {
+      "id": "rin__sog3_",
+      "name": "Rin",
+      "path": "resources/monster_rin_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "mago_kai__sog3_",
+      "name": "Mago Kai",
+      "path": "resources/monster_mago_kai_sog3.rpg",
+      "updated_at": "2026-04-15T14:13:10.473994"
+    },
+    {
+      "id": "dalgyal_gwishin__sog2_",
+      "name": "Dalgyal Gwishin",
+      "path": "resources/monster_dalgyal_gwishin_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "open_the_wall_of_ghosts__sog2_",
+      "name": "Open the Wall of Ghosts",
+      "path": "resources/spell_open_the_wall_of_ghosts_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "spiritsight_tea__sog2_",
+      "name": "Spiritsight Tea",
+      "path": "resources/item_spiritsight_tea_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.320152+00:00"
+    },
+    {
+      "id": "lifes_flowing_river__sog2_",
+      "name": "Life's Flowing River",
+      "path": "resources/spell_life_s_flowing_river_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "imprecasia__sog4_",
+      "name": "Imprecasia",
+      "path": "resources/monster_imprecasia_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "fateful_condemnation__sog2_",
+      "name": "Fateful Condemnation",
+      "path": "resources/spell_fateful_condemnation_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "hong_meigui__sog4_",
+      "name": "Hong Meigui",
+      "path": "resources/monster_hong_meigui_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "entangle_fate__sog2_",
+      "name": "Entangle Fate",
+      "path": "resources/spell_entangle_fate_sog2.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "major_silversoul_bomb__sog4_",
+      "name": "Major Silversoul Bomb",
+      "path": "resources/item_major_silversoul_bomb_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.328586+00:00"
+    },
+    {
+      "id": "matsuki_s_medicinal_wine__sog1_",
+      "name": "Matsuki's Medicinal Wine",
+      "path": "resources/item_matsuki_s_medicinal_wine_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.313447+00:00"
+    },
+    {
+      "id": "branch_of_the_great_sugi__sog2_",
+      "name": "Branch of the Great Sugi",
+      "path": "resources/item_branch_of_the_great_sugi_sog2.rpg",
+      "updated_at": "2026-04-20T18:19:34.315935+00:00"
+    },
+    {
+      "id": "ren_mei_li__sog4_",
+      "name": "Ren Mei Li",
+      "path": "resources/monster_ren_mei_li_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "very_drunken_jinkin__sog1_",
+      "name": "Very Drunken Jinkin",
+      "path": "resources/monster_very_drunken_jinkin_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    },
+    {
+      "id": "argyrzei__sog4_",
+      "name": "Argyrzei",
+      "path": "resources/monster_argyrzei_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "transmigrate__sog3_",
+      "name": "Transmigrate",
+      "path": "resources/spell_transmigrate_sog3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "algriever__sog4_",
+      "name": "Algriever",
+      "path": "resources/monster_algriever_sog4.rpg",
+      "updated_at": "2026-04-15T14:13:10.654668"
+    },
+    {
+      "id": "privacy_ward_fulu_hallway__sog1_",
+      "name": "Privacy Ward Fulu (Hallway)",
+      "path": "resources/item_privacy_ward_fulu_hallway_sog1.rpg",
+      "updated_at": "2026-04-20T18:19:34.313975+00:00"
+    },
+    {
+      "id": "sanctified_beans__sog4_",
+      "name": "Sanctified Beans",
+      "path": "resources/item_sanctified_beans_sog4.rpg",
+      "updated_at": "2026-04-20T18:19:34.327343+00:00"
+    },
+    {
+      "id": "ijda__sog2_",
+      "name": "Ijda",
+      "path": "resources/monster_ijda_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "heart_eating_vulture__sog2_",
+      "name": "Heart-Eating Vulture",
+      "path": "resources/monster_heart_eating_vulture_sog2.rpg",
+      "updated_at": "2026-04-15T14:13:10.291231"
+    },
+    {
+      "id": "northridge_scholar__sog0_",
+      "name": "Northridge Scholar",
+      "path": "resources/background_northridge_scholar_sog0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "noppera_bo_grunt__sog1_",
+      "name": "Noppera-Bo Grunt",
+      "path": "resources/monster_noppera_bo_grunt_sog1.rpg",
+      "updated_at": "2026-04-15T14:13:10.102725"
+    }
+  ]
+}
